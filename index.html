@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IC AUTO - Mașini verificate, prețuri corecte și automobile de încredere în Moldova.">
+    <title>IC AUTO | Mașini de încredere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">IC <span>AUTO</span></div>
+
+    <nav>
+        <a href="#acasa">Acasă</a>
+        <a href="#masini">Mașini</a>
+        <a href="#despre">Despre noi</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="acasa">
+    <p>BINE AI VENIT LA</p>
+    <h1>IC AUTO</h1>
+    <p>Mașini de încredere. Oameni serioși.</p>
+    <p>Mașini verificate, prețuri corecte și automobile pentru fiecare drum.</p>
+
+    <button onclick="document.getElementById('masini').scrollIntoView()">
+        Vezi mașinile disponibile →
+    </button>
+</section>
+
+<section class="cars" id="masini">
+    <h2>Mașini disponibile</h2>
+    <div id="cars-list"></div>
+
+    <div class="car-grid">
+
+        <div class="car-card">
+            <img src="https://eedfmhtzannuawpztwus.supabase.co/storage/v1/object/public/cars-images/g20.2.jpg" alt="BMW">
+            <div class="car-info">
+                <h3>BMW G20</h3>
+                <p>An: 2020</p>
+                <p>Combustibil: 3.0 Benzin l</p>
+                <p>180 000 km</p>
+                <p class="price">38 000 €</p>
+            </div>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=700" alt="Mercedes">
+            <div class="car-info">
+                <h3>Mercedes-Benz GLC</h3>
+                <p>An: 2019</p>
+                <p>Combustibil: Diesel</p>
+                <p>160 000 km</p>
+                <p class="price">24 900 €</p>
+            </div>
+        </div>
+
+        
+    </div>
+</section>
+
+<section class="cars" id="despre">
+    <h2>Despre IC AUTO</h2>
+    <p>Suntem dedicați automobilelor de calitate și clienților mulțumiți.</p>
+</section>
+
+<section class="cars" id="contact">
+    <h2>Contactează-ne</h2>
+    <p>Chișinău, Moldova</p>
+    <p>Telefon: +373 78929830</p>
+    <p>Nume: Ion Cobzari </p>
+</section>
+
+<footer style="padding:30px;text-align:center;background:#050505;">
+    © 2026 IC AUTO. Toate drepturile rezervate.
+</footer>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
